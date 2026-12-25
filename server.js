@@ -13,7 +13,7 @@ const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const CONFIG_FILE = path.join(ROOT, "config.json");
 const PHOTO_DIR = path.join(ROOT, "assets", "photos");
 const MUSIC_DIR = path.join(ROOT, "assets", "music");
-const HOST = "127.0.0.1";
+const HOST = "0.0.0.0";
 const START_PORT = Number(process.env.PORT) || 3000;
 const MAX_UPLOAD = 60 * 1024 * 1024; // 60 MB
 
